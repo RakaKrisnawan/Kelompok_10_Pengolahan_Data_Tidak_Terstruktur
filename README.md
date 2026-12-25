@@ -2,5 +2,5 @@
 Deteksi tingkat kerusakan jalan dari foto warga (CNN vs HOG+SVM, MongoDB, FastAPI).
 # Nama Anggota Kelompok
 Nama 1
-Nama 2
+Made Raka Krinawan Maheswara (240030209)
 Nama 3
