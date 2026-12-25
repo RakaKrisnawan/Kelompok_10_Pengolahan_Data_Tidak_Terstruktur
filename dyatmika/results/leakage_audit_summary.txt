@@ -1,0 +1,7 @@
+Train images: 600
+Test images: 300
+Exact duplicate pairs: 0
+Common filenames: 0
+Near-duplicate candidates (dHash distance <= 4): 0
+
+Near duplicates are candidates for visual review, not confirmed leakage.
