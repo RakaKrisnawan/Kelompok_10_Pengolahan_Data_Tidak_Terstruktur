@@ -3,4 +3,4 @@ Deteksi tingkat kerusakan jalan dari foto warga (CNN vs HOG+SVM, MongoDB, FastAP
 # Nama Anggota Kelompok
 Nama 1
 Made Raka Krinawan Maheswara (240030209)
-Nama 3
+Ida Bagus Pidada Dwipayana (240030262)
