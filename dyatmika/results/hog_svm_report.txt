@@ -1,0 +1,12 @@
+Accuracy: 0.4500\nTraining time (seconds): 28.28\nTest prediction time (seconds): 0.01\n\nClassification report:\n              precision    recall  f1-score   support
+
+        baik       0.56      0.41      0.47       100
+rusak_ringan       0.35      0.35      0.35       100
+ rusak_berat       0.47      0.59      0.52       100
+
+    accuracy                           0.45       300
+   macro avg       0.46      0.45      0.45       300
+weighted avg       0.46      0.45      0.45       300
+\nConfusion matrix:\n[[41 36 23]
+ [21 35 44]
+ [11 30 59]]\n

@@ -1,0 +1,25 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Dataset dan hasil upload
+Dataset/
+uploads/
+
+# Environment variables
+.env
+
+# Editor dan sistem
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Model AI - tidak diunggah ke GitHub
+/models/*.keras
+/models/*.joblib
