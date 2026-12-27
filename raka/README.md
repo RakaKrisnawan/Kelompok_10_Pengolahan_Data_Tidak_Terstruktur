@@ -42,4 +42,4 @@ MobileNetV2 dengan CLAHE memperoleh akurasi tertinggi (65,67%) dan F1 makro 0,66
 - Waktu training HOG-SVM tidak memasukkan ekstraksi fitur train; waktu Colab bukan latensi aplikasi.
 - Pipeline resize deep learning baseline (Keras) dan CLAHE (OpenCV) berbeda.
 - Sumber dan lisensi RQD belum diverifikasi; tidak ada gambar atau bobot model dalam paket ini.
-- Versi publik mengubah konfigurasi lokasi, dokumentasi, dan membersihkan output; belum dijalankan ulang pada RQD. Kedua CSV merupakan salinan tanpa perubahan dari run sebelumnya.
+- Versi publik telah berhasil dijalankan ulang pada dataset RQD menggunakan CPU pada 27 Desember 2026 dengan konfigurasi tanpa CLAHE. Pemeriksaan integritas dataset dan evaluasi seluruh model berhasil dilakukan, dengan MobileNetV2 memperoleh akurasi tertinggi sebesar 64,00%. Konfigurasi dengan CLAHE belum diuji ulang pada versi publik berdasarkan kesepakatan kelompok. Kedua CSV tetap menggunakan hasil eksperimen GPU T4 pada 26 Desember 2026.
