@@ -209,5 +209,19 @@ Pengembangan selanjutnya dapat dilakukan dengan menambah variasi dataset, mening
 
 ## Referensi
 
-- Martin Lank (2021), [Road Quality Classification](https://github.com/lenoch0d/road-quality-classification).
-- Road Quality Dataset (RQD), digunakan sebagai dataset eksperimen proyek.
+### Sumber Dataset
+
+1. Lank, M. (2021). *Road Quality Classification*. [GitHub Repository](https://github.com/lenoch0d/road-quality-classification).
+2. Road Quality Dataset (RQD), digunakan sebagai dataset eksperimen dalam proyek ini.
+
+### Artikel Ilmiah
+
+1. Arya, D., Maeda, H., Ghosh, S. K., Toshniwal, D., & Sekimoto, Y. (2024). RDD2022: A multi-national image dataset for automatic road damage detection. *Geoscience Data Journal, 11*, 846–862. https://doi.org/10.1002/gdj3.260
+
+2. Sandler, M., Howard, A., Zhu, M., Zhmoginov, A., & Chen, L. C. (2018). MobileNetV2: Inverted Residuals and Linear Bottlenecks. *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition*. https://doi.org/10.1109/CVPR.2018.00474
+
+3. Sulistyaningrum, D. R., Putri, S. A. M., Setiyono, B., Ahyudanari, E., & Oranova, D. (2021). Classification of Damaged Road Types Using Multiclass Support Vector Machine (SVM). *Journal of Physics: Conference Series, 1821*(1), 012048. https://doi.org/10.1088/1742-6596/1821/1/012048
+
+4. Freitas, G. T. M., Mota, G. G. C., Nobre Júnior, E. F., & Albuquerque, V. H. C. (2025). Impact of Image Enhancement Filters on Road Defect Detection Using Deep Learning. *Computer on the Beach*. https://doi.org/10.14210/cotb.v16.p213-218
+
+5. Alqethami, S., Alghamdi, S., Alsubait, T., & Alhakami, H. (2022). RoadNet: Efficient Model to Detect and Classify Road Damages. *Applied Sciences, 12*(22), 11529. https://doi.org/10.3390/app122211529
