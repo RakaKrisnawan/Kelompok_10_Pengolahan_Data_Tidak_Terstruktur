@@ -14,7 +14,7 @@ Proyek ini merupakan tugas kelompok untuk mata kuliah Pengolahan Data Tidak Ters
 
 Anggota kelompok:
 1. I Putu Dyatmika Sujana (240030059)
-2. Made Raka (240030209)
+2. Made Raka Krisnawan Maheswara (240030209)
 3. Ida Bagus Pidada Dwipayana (240030262)
 
 Semester Ganjil 2026/2027
