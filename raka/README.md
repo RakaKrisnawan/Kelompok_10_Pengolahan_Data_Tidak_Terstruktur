@@ -29,8 +29,7 @@ dan dengan CLAHE.
 
 1. Siapkan ZIP dataset final RQD melalui bagian Akses dataset,
    kemudian simpan pada Google Drive. Dataset tidak disimpan
-   langsung dalam repository GitHub. Sumber, lisensi, dan
-   pemetaan label asli masih perlu diverifikasi.
+   langsung dalam repository GitHub.
 2. Buka notebook di Colab, pilih GPU jika tersedia, sesuaikan PROJECT_DIR dan ZIP_PATH. ZIP berisi dataset_900/train/{baik,rusak_berat,rusak_ringan} dan dataset_900/test/{baik,rusak_berat,rusak_ringan}.
 3. Gunakan USE_CLAHE = False dan Run all; hasil serta daftar pembagian data disimpan di subfolder hasil_colab pada Drive.
 4. Ubah USE_CLAHE = True dan Run all dengan folder output yang sama. Pastikan pemeriksaan pembagian data lolos.
