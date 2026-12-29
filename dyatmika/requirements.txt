@@ -1,0 +1,14 @@
+
+Flask
+Flask-Cors
+pymongo
+numpy
+Pillow
+tensorflow
+scikit-learn
+opencv-python
+matplotlib
+pandas
+seaborn
+joblib
+python-dotenv
